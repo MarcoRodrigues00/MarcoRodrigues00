@@ -13,7 +13,7 @@
 
 ### 🎯 Looking for
 
-**Junior SOC Analyst · Junior AppSec / Security Analyst** — Curitiba (on-site / hybrid) or remote.
+**Junior SOC Analyst · Junior AppSec / DevSecOps · Security Analyst** — Curitiba (on-site / hybrid) or remote.
 
 ### 🔭 About
 
@@ -29,6 +29,7 @@ line between sanitized portfolio material and raw/private evidence.
 | 🔐 **[ClinicBridge](https://github.com/MarcoRodrigues00/clinicbridge)** | Secure-by-design clinic-management MVP: strict multi-tenant isolation, JWT + MFA (encrypted TOTP secret), PII masking, metadata-only audit and **64 automated security tests** in CI. *Synthetic data — not production.* | TypeScript · Node · React · PostgreSQL · Docker · CI |
 | 🛡️ **[portal-academico-seguro](https://github.com/MarcoRodrigues00/portal-academico-seguro)** | A secure web portal taken through the full lifecycle: **secure development** (Helmet, Zod, Keycloak/JWKS) → **blue-team defense** (pfSense, ModSecurity WAF, Wazuh/Prometheus/Grafana) → **pentest** in a 10-team round. | Node · React · Keycloak · Nginx/WAF · Docker |
 | 📡 **[ESP32 Mini Firewall Gateway](https://github.com/MarcoRodrigues00/ESP32-Mini-Firewall-Gateway)** | Cyber-physical security monitor on a real ESP32: embedded web dashboard, didactic HTTP firewall, flood/scan detection, event log, energy telemetry (INA219) and FreeRTOS tasks — with performance metrics, lab evidence and a CI firmware build. | C++ · ESP32 · PlatformIO · FreeRTOS |
+| 🎓 **[tryhackme-journey](https://github.com/MarcoRodrigues00/tryhackme-journey)** | Dated log of my TryHackMe SOC (Security Operations Center) Level 1 path: every room, what I learned and the mistakes that taught me most (Elastic/KQL, Splunk/SPL, MITRE ATT&CK, Pyramid of Pain). | TryHackMe · Elastic · Splunk |
 | 🧪 **[ai-pentest-lab](https://github.com/MarcoRodrigues00/ai-pentest-lab)** | Write-up of an AI-assisted, human-in-the-loop pentest lab — methodology, vulnerability analysis (XSS/SQLi/CSRF/SSRF…) and sanitized findings. The runnable tooling is kept private by design. | Security engineering · methodology · LLM (local) |
 
 ### 📜 Certifications
